@@ -1,0 +1,7 @@
+.container {
+  text-align: center;
+  padding: 40px;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #dbeafe, #fff);
+  min-height: 100vh;
+}
